@@ -1,0 +1,26 @@
+name: company_yolo_app
+description: Real-time Person Detection & Tracking App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ultralytics_yolo: ^0.9.7
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/models/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/yolo11n.tflite
+    - assets/models/icon/app_icon.png
